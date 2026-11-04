@@ -33,9 +33,18 @@ I'm a Computer Science Student and aspiring **Junior Front-End Developer** based
 
 ## 📈 Activity Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutoshhathidara.com/graph?username=diptods&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  <a href="https://github.com/diptods?tab=contributions">
+    <img src="https://img.shields.io/badge/View_Live_Activity_Graph-3b4261?style=for-the-badge&logo=github&logoColor=white" alt="Activity Graph" />
+  </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/diptods?tab=contributions">
+    <img src="https://img.shields.io/badge/📊_View_Live_Contribution_Graph-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7&color=1a1b26" alt="Activity Graph" />
+  </a>
+</p>
+
+---
 ## 💻 Languages and Tools
 
 <div align="center">
@@ -66,24 +75,26 @@ I'm a Computer Science Student and aspiring **Junior Front-End Developer** based
 
 
 ## 📊 GitHub Stats
+
 <p align="center">
   <table align="center">
     <tr>
+      <!-- First Row: Repos Per Language & Streak Stats -->
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs?username=diptods&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diptods&theme=tokyonight" alt="Repos Per Language" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=diptods&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=diptods&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
       </td>
-      <td>
-        <p align="center">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=diptods&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-        </p>
+    </tr>
+    <tr>
+      <!-- Second Row: Profile Details -->
+      <td colspan="2" align="center">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=diptods&theme=tokyonight" alt="Profile Details" />
       </td>
     </tr>
   </table>
-</p> 
-
+</p>
 
 ## 🌐 Connect With Me
 
