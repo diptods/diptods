@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 
-I'm a Computer Science Student and aspiring **Junior Front-End Developer** based in Bangladesh ![Bangladesh](https://shields.io)
+I'm a Computer Science Student and aspiring **Junior Front-End Developer** based in Bangladesh &#x1f1e7;&#x1f1e9;
 , with a strong enthusiasm for the **MERN stack** and **cybersecurity**. Dedicated to creating modern, responsive, and user-friendly web applications while continuously expanding technical expertise across full-stack development and information security.
 
 - 🔭 Currently working on building responsive web applications and enhancing front-end user experiences
